@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RyuIDE</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; display: flex; flex-direction: column; height: 100vh; }
+    #toolbar { padding: 10px; background: #eee; display: flex; gap: 10px; }
+    button { padding: 10px 20px; font-size: 16px; }
+    #editor { flex-grow: 1; padding: 10px; font-family: monospace; font-size: 14px; width: 100%; }
+    #output { height: 120px; overflow-y: auto; background: #111; color: #0f0; padding: 5px; font-family: monospace; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div id="toolbar">
+    <button id="writeBtn">Write</button>
+    <button id="runBtn">Run</button>
+  </div>
+  <textarea id="editor"></textarea>
+  <pre id="output"></pre>
+  <script src="renderer.js"></script>
+</body>
+</html>
